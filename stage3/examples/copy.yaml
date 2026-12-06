@@ -1,0 +1,54 @@
+program:
+  - op: load_const
+    b: 500
+    c: 200
+  - op: load_const
+    b: 300
+    c: 10
+  - op: load_const
+    b: 301
+    c: 20
+  - op: load_const
+    b: 302
+    c: 30
+  - op: load_const
+    b: 303
+    c: 40
+  - op: load_const
+    b: 304
+    c: 50
+  - op: read
+    b: 600
+    c: 300
+  - op: write
+    b: 600
+    c: 0
+    d: 500
+  - op: read
+    b: 600
+    c: 301
+  - op: write
+    b: 600
+    c: 1
+    d: 500
+  - op: read
+    b: 600
+    c: 302
+  - op: write
+    b: 600
+    c: 2
+    d: 500
+  - op: read
+    b: 600
+    c: 303
+  - op: write
+    b: 600
+    c: 3
+    d: 500
+  - op: read
+    b: 600
+    c: 304
+  - op: write
+    b: 600
+    c: 4
+    d: 500
