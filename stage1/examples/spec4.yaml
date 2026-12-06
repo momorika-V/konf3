@@ -1,0 +1,15 @@
+program:
+  - op: load_const
+    b: 67
+    c: 619
+  - op: read
+    b: 737
+    c: 274
+  - op: write
+    b: 662
+    c: 337
+    d: 305
+  - op: rotl
+    b: 766
+    c: 189
+    d: 940
